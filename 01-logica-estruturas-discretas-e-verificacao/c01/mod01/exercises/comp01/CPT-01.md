@@ -81,33 +81,51 @@ d)
 
 
 **Questão 08)**
-a) $x^2 - 5x + 4 = 0$
-$(\exists x)(x^2 - 5x + 4 = 0)$
+a)  $(\exists x)(x^2 - 5x + 4 = 0)$
 
-b) $(a + 1)(a - 1) = a^2 - 1$
-$(\forall a)((a + 1)(a - 1) = a^2 - 1)$
+b) $(\forall a)((a + 1)(a - 1) = a^2 - 1)$
 
-c) $\frac{y}{3} + \frac{y}{4} \neq \frac{y}{7}$ *(estava $\forall y$, mas falha para $y = 0$)*
-$(\exists y)\left(\frac{y}{3} + \frac{y}{4} \neq \frac{y}{7}\right)$
+c) $(\exists y)\left(\frac{y}{3} + \frac{y}{4} \neq \frac{y}{7}\right)$ *(estava $\forall y$, mas falha para $y = 0$)*
 
-d) $\sqrt{m^2} + 9 \neq m + 3$
-$(\forall m)(\sqrt{m^2} + 9 \neq m + 3)$
+d) $(\forall m)(\sqrt{m^2} + 9 \neq m + 3)$
 
-e) $-(-x) = x$
-$(\forall x)(-(-x) = x)$
+e) $(\forall x)(-(-x) = x)$
 
-f) $5a + 4 \leqslant 11$ *(estava $\exists x$, variável incorreta)*
-$(\exists a)(5a + 4 \leqslant 11)$
+f) $(\exists a)(5a + 4 \leqslant 11)$ *(estava $\exists x$, variável incorreta)*
 
-g) $\sqrt{x^2} = x$
-$(\exists x)(\sqrt{x^2} = x)$
+g) $(\exists x)(\sqrt{x^2} = x)$
 
-h) $\frac{a^2 - a}{a} = a - 1$ *(estava $\forall x$, variável incorreta e falha para $a = 0$)*
-$(\exists a)\left(\frac{a^2 - a}{a} = a - 1\right)$
+h) $(\exists a)\left(\frac{a^2 - a}{a} = a - 1\right)$ *(estava $\forall x$, variável incorreta e falha para $a = 0$)*
+
+**Questão 09) e 10)**
+a) $\text{mdc}(2, 3) \neq 1 \text{ e } \text{mmc}(2, 3) = 6$ — **F**
+
+b) $\frac{3}{5} \neq \frac{6}{10} \text{ e } 3 \cdot 10 = 6 \cdot 5$ — **F**
+
+c) $\frac{3}{7} < 1 \text{ ou } -3 < -7$ — **V**
+
+d) $2^2 = 4 \land \sqrt{4} \neq 2$ — **F**
+
+e) $(-3)^2 = 9 \land \sqrt{9} = -3$ — **F**
+
+f) $2 \leqslant 5 \land 3^2 > 5^2$ — **F**
+
+g) $(\exists x)(x > 2 \land 3^x \leqslant 3^2)$ — **F** *(negação correta, mas o valor lógico estava **V**; como a função $f(x) = 3^x$ é estritamente crescente, não existe $x > 2$ com $3^x \leqslant 9$)*
+
+h) $(\forall x)(\sqrt{x} \geqslant 0)$ — **V** *(válido no domínio em que $\sqrt{x}$ está definida, pois a raiz quadrada principal é sempre não negativa)*
+
+i) Existe pelo menos um número inteiro primo que não é ímpar. — **V** *(contraexemplo: $2$)*
+
+j) Existe pelo menos um triângulo isósceles que não é equilátero. — **V** *(corrigido pequeno erro de digitação em "Existe")*
+
+k) Todo losango é quadrado. — **F** *(negação correta, mas o valor lógico estava **V**; existem losangos cujos ângulos internos não são retos)*
+
+l) Não existe um número cuja raiz quadrada seja zero. — **F** *(ou: "Todo número tem raiz quadrada diferente de zero"; ajustada apenas a concordância)*
+
+m) Existe pelo menos um triângulo que tem três ângulos congruentes e não tem três lados congruentes. — **F**
 
 
-
-
+---
 
 ### Desempenho
 
@@ -121,9 +139,9 @@ $(\exists a)\left(\frac{a^2 - a}{a} = a - 1\right)$
 | **Questão 06** | 4 | 4 | 0 | — *(ajustar justificativa de **P1**)* |
 | **Questão 07** | 17 | 17 | 0 | — *(refinar redação de **7b.5**, **7c.1**, **7c.3** e **7d.1**)* |
 | **Questão 08** | 8 | 6 | 2 | **8c** (caso $y = 0$), **8h** (divisão por zero em $a = 0$) *(ajustar variável em **8f**)* |
-| **Total** | **67** | **62** | **5** | **92,5% de aproveitamento** |
-
-
+| **Questão 09** | 13 | 13 | 0 | — *(ajustar digitação/concordância em **9j** e **9l**)* |
+| **Questão 10** | 13 | 11 | 2 | **10g** ($f(x) = 3^x$ é crescente), **10k** (nem todo losango é quadrado) |
+| **Total** | **93** | **86** | **7** | **92,5% de aproveitamento** |
 
 
 ---
