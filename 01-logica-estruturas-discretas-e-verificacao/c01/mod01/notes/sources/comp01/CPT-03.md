@@ -1,50 +1,85 @@
 # Capítulo III — Conjuntos numéricos ¹
 
-## Conjunto dos números naturais ($\mathbb{N}$)
-* **Definição:** $\mathbb{N} = \{0, 1, 2, 3, 4, \dots\}$
-* **Naturais não nulos:** $\mathbb{N}^* = \{1, 2, 3, 4, \dots\} = \mathbb{N} - \{0\}$
+## Conjunto dos números naturais (\(\mathbb{N}\))
 
-### Propriedades ($\forall a, b, c \in \mathbb{N}$)
-* **Fechamento:** $(a + b) \in \mathbb{N}$ e $(a \cdot b) \in \mathbb{N}$ *(não fechado para $-$ e $\div$)*.
-* **Comutativa:** $a + b = b + a$ e $a \cdot b = b \cdot a$
-* **Associativa:** $(a + b) + c = a + (b + c)$ e $(a \cdot b) \cdot c = a \cdot (b \cdot c)$
-* **Elemento neutro:** $a + 0 = a$ *(adição)* e $a \cdot 1 = a$ *(multiplicação)*
-* **Distributiva:** $a \cdot (b + c) = a \cdot b + a \cdot c$
-* **Boa Ordenação:** todo subconjunto não vazio de $\mathbb{N}$ possui um menor elemento.
+* **Definição:** \(\mathbb{N} = \{0, 1, 2, 3, 4, \dots\}\) e \(\mathbb{N}^* = \mathbb{N} - \{0\}\).
+* **Propriedades (\(\forall a, b, c \in \mathbb{N}\)):**
+  * **Fechamento:** \((a + b) \in \mathbb{N}\) e \((a \cdot b) \in \mathbb{N}\) *(não fechado para \(-\) e \(\div\))*.
+  * **Comutativa:** \(a + b = b + a\) e \(a \cdot b = b \cdot a\).
+  * **Associativa:** \((a + b) + c = a + (b + c)\) e \((a \cdot b) \cdot c = a \cdot (b \cdot c)\).
+  * **Elemento neutro:** \(a + 0 = a\) e \(a \cdot 1 = a\).
+  * **Distributiva:** \(a \cdot (b + c) = a \cdot b + a \cdot c\).
+  * **Boa ordenação:** todo subconjunto não vazio de \(\mathbb{N}\) possui um menor elemento.
 
-## Conjunto dos números inteiros ($\mathbb{Z}$)
-* **Definição:** $\mathbb{Z} = \{\dots, -3, -2, -1, 0, 1, 2, 3, \dots\}$ *(note que $\mathbb{N} \subset \mathbb{Z}$)*.
-* **Subconjuntos notáveis:**
-  * Inteiros não nulos: $\mathbb{Z}^* = \mathbb{Z} - \{0\}$
-  * Inteiros não negativos: $\mathbb{Z}_+ = \{0, 1, 2, 3, \dots\} = \mathbb{N}$
-  * Inteiros positivos: $\mathbb{Z}_+^* = \{1, 2, 3, \dots\} = \mathbb{N}^*$
-  * Inteiros não positivos: $\mathbb{Z}_- = \{\dots, -3, -2, -1, 0\}$
-  * Inteiros negativos: $\mathbb{Z}_-^* = \{\dots, -3, -2, -1\}$
+## Conjunto dos números inteiros (\(\mathbb{Z}\))
 
-### Propriedades ($\forall a, b, c \in \mathbb{Z}$)
-* Além das propriedades de $\mathbb{N}$ (fechamento para $+$ e $\cdot$, comutativa, associativa, elemento neutro e distributiva), $\mathbb{Z}$ possui:
-* **Fechamento na subtração:** $(a - b) \in \mathbb{Z}$ *(ainda não fechado para $\div$)*.
-* **Elemento oposto (simétrico aditivo):** $\forall a \in \mathbb{Z},\; \exists (-a) \in \mathbb{Z} \mid a + (-a) = 0$
+* **Definição:** \(\mathbb{Z} = \{\dots, -3, -2, -1, 0, 1, 2, 3, \dots\}\) *(com \(\mathbb{N} \subset \mathbb{Z}\))*.
+* **Subconjuntos:** \(\mathbb{Z}^* = \mathbb{Z} - \{0\}\), \(\mathbb{Z}_+ = \mathbb{N}\), \(\mathbb{Z}_+^* = \mathbb{N}^*\), \(\mathbb{Z}_- = \{\dots, -2, -1, 0\}\) e \(\mathbb{Z}_-^* = \{\dots, -2, -1\}\).
+* **Novas propriedades (\(\forall a, b \in \mathbb{Z}\)):** mantém as de \(\mathbb{N}\) e ganha:
+  * **Fechamento na subtração:** \((a - b) \in \mathbb{Z}\) *(ainda não fechado para \(\div\))*.
+  * **Elemento oposto:** \(\forall a \in \mathbb{Z},\; \exists (-a) \in \mathbb{Z} \mid a + (-a) = 0\).
+* **Reta orientada:** \(0\) é a origem; \(\mathbb{Z}_+^*\) à direita; \(\mathbb{Z}_-^*\) à esquerda. O simétrico \(-a\) tem a mesma distância de \(0\) que \(a\).
 
-### Os números inteiros e a reta
-* Cada número inteiro corresponde a um ponto na reta orientada: o \(0\) é a origem, os positivos (\(\mathbb{Z}_+^*\)) ficam à direita e os negativos (\(\mathbb{Z}_-^*\)) ficam à esquerda, mantendo a mesma unidade de distância entre consecutivos.
-* **Simétrico de um ponto:** a distância de \(-a\) até a origem \(0\) é igual à distância de \(a\) até \(0\).
+### Divisibilidade em \(\mathbb{Z}\)
 
-```text
-          ◄─────── distância d ───────►◄─────── distância d ───────►
-  ◄───●───────●───────●───────●───────●───────●───────●───────●───────●───►
-     -4      -3      -2      -1       0       1       2       3       4
-             (-a)                  (origem)                  (a)
-      ◄── Negativos (Z*₋) ──                  ── Positivos (Z*₊) ──►
-```
+* **Divisor (\(a \mid b\)):** \(a \mid b \Leftrightarrow (\exists c \in \mathbb{Z})(c \cdot a = b)\).
+* **Conjunto dos divisores:** \(D(a) = \{x \in \mathbb{Z} \mid x \mid a\}\).
+* **Número primo (\(p\)):** \(p \notin \{0, 1, -1\}\) e \(D(p) = \{1, -1, p, -p\}\).
 
-### Divisibilidade
-* **Divisor ($a \mid b$):** dados $a, b \in \mathbb{Z}$, dizemos que $a$ é divisor de $b$ ($b$ é divisível por $a$, ou $b$ é múltiplo de $a$) se existe um inteiro $c$ que multiplica $a$ resultando em $b$:
-  $$a \mid b \Leftrightarrow (\exists c \in \mathbb{Z})(c \cdot a = b)$$
-* **Conjunto dos divisores ($D(a)$):** conjunto de todos os inteiros que dividem $a$:
-  $$D(a) = \{x \in \mathbb{Z} \mid x \mid a\}$$
-* **Número primo ($p$):** um inteiro $p$ é primo quando possui exatamente quatro divisores inteiros:
-  $$p \text{ é primo} \Leftrightarrow p \notin \{0, 1, -1\} \text{ e } D(p) = \{1, -1, p, -p\}$$
+## Conjunto dos números racionais (\(\mathbb{Q}\))
+
+* **Definição:** \(\mathbb{Q} = \left\{ \frac{a}{b} \;\middle\vert{}\; a \in \mathbb{Z} \text{ e } b \in \mathbb{Z}^* \right\}\) *(com \(\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q}\))*.
+* **Operações fundamentais** (\(b \neq 0, d \neq 0\)):
+  * **Igualdade:** \(\frac{a}{b} = \frac{c}{d} \Leftrightarrow a \cdot d = b \cdot c\)
+  * **Adição:** \(\frac{a}{b} + \frac{c}{d} = \frac{a \cdot d + b \cdot c}{b \cdot d}\)
+  * **Multiplicação:** \(\frac{a}{b} \cdot \frac{c}{d} = \frac{a \cdot c}{b \cdot d}\)
+* **Fração irredutível:** \(\frac{a}{b}\) com \(\text{mdc}(a, b) = 1\).
+* **Novas propriedades (\(\forall x, y \in \mathbb{Q}\)):** mantém as de \(\mathbb{Z}\) e ganha:
+  * **Elemento inverso:** \(\forall x \in \mathbb{Q}^*,\; \exists x^{-1} \in \mathbb{Q}^* \mid x \cdot x^{-1} = 1\).
+  * **Fechamento na divisão:** para \(x \in \mathbb{Q}\) e \(y \in \mathbb{Q}^*\), \(\frac{x}{y} = x \cdot y^{-1} \in \mathbb{Q}\).
+  * **Densidade:** entre dois racionais distintos sempre existe outro racional.
+* **Representação decimal e geratriz:**
+  * **Decimal exata:** finitas casas após a vírgula *(denominador irredutível só com fatores \(2\) e/ou \(5\))*.
+  * **Dízima periódica:** infinitas casas com período repetitivo.
+  * **Fração geratriz:** numerador = *(inteiro + antiperíodo + período) \(-\) (inteiro + antiperíodo)*; denominador = um \(9\) por algarismo do período seguido de um \(0\) por algarismo do antiperíodo.
+
+## Conjunto dos números reais (\(\mathbb{R}\))
+
+* **Definição:** \(\mathbb{R} = \mathbb{Q} \cup (\mathbb{R} - \mathbb{Q})\), com \(\mathbb{Q} \cap (\mathbb{R} - \mathbb{Q}) = \emptyset\).
+* **Irracionais (\(\mathbb{R} - \mathbb{Q}\)):** representação decimal infinita e não periódica.
+  * Se \(p\) é primo positivo, \(\sqrt{p} \notin \mathbb{Q}\).
+  * Se \(\alpha \notin \mathbb{Q}\) e \(r \in \mathbb{Q}^*\), então \(\alpha \pm r\), \(\alpha \cdot r\), \(\frac{\alpha}{r}\) e \(\frac{r}{\alpha}\) são irracionais *(operações entre dois irracionais podem dar racional)*.
+* **Propriedades:** corpo ordenado completo; \(\forall a \in \mathbb{R}_+\) e \(n \in \mathbb{N}^*\), existe \(\sqrt[n]{a} \in \mathbb{R}_+\).
+* **Reta real:** correspondência biunívoca com \(\mathbb{R}\). \(a < x\) se \(x\) está à direita de \(a\), e \(a > x\) se está à esquerda.
+
+## Intervalos
+
+Dados \(a, b \in \mathbb{R}\) com \(a < b\):
+
+| Notação | Descrição | Conjunto |
+| :--- | :--- | :--- |
+| \([a, b]\) | Fechado | \(\{x \in \mathbb{R} \mid a \leqslant x \leqslant b\}\) |
+| \(]a, b[\) ou \((a, b)\) | Aberto | \(\{x \in \mathbb{R} \mid a < x < b\}\) |
+| \([a, b[\) ou \([a, b)\) | Fechado à esq., aberto à dir. | \(\{x \in \mathbb{R} \mid a \leqslant x < b\}\) |
+| \(]a, b]\) ou \((a, b]\) | Aberto à esq., fechado à dir. | \(\{x \in \mathbb{R} \mid a < x \leqslant b\}\) |
+| \([a, +\infty[\) | Fechado à esq. até \(+\infty\) | \(\{x \in \mathbb{R} \mid x \geqslant a\}\) |
+| \(]a, +\infty[\) | Aberto à esq. até \(+\infty\) | \(\{x \in \mathbb{R} \mid x > a\}\) |
+| \(]-\infty, b]\) | De \(-\infty\) até fechado à dir. | \(\{x \in \mathbb{R} \mid x \leqslant b\}\) |
+| \(]-\infty, b[\) | De \(-\infty\) até aberto à dir. | \(\{x \in \mathbb{R} \mid x < b\}\) |
+| \(]-\infty, +\infty[\) | Reta real completa | \(\mathbb{R}\) |
+
+## Conjunto dos números complexos (\(\mathbb{C}\))
+
+* **Definição:** \(\mathbb{C} = \{a + bi \mid a \in \mathbb{R},\; b \in \mathbb{R} \text{ e } i^2 = -1\}\), com \(\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R} \subset \mathbb{C}\).
+* **Componentes de \(z = a + bi\):** \(a = \text{Re}(z)\) (parte real) e \(b = \text{Im}(z)\) (parte imaginária).
+* **Casos particulares:** \(b = 0 \implies z \in \mathbb{R}\); \(a = 0 \text{ e } b \neq 0 \implies z = bi\) (imaginário puro).
+
+## Apêndice — Princípio da indução finita (PIF)
+
+* **Indução vulgar:** generalização por casos particulares *(não serve como prova matemática)*.
+* **Princípio da indução finita:** para provar \(P(n)\) para todo \(n \in \mathbb{N}\) com \(n \geqslant n_0\):
+  1. **Base de indução:** verificar que \(P(n_0)\) é verdadeira.
+  2. **Passo indutivo:** provar que \(\forall k \geqslant n_0,\; P(k) \implies P(k + 1)\) *(assumindo \(P(k)\) como Hipótese de Indução)*.
 
 ---
 
